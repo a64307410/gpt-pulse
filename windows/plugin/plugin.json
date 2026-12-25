@@ -1,0 +1,15 @@
+{
+  "name": "chatgpt-pulse",
+  "version": "1.3.7",
+  "description": "在 Windows 上跟随当前 Codex 会话，纯本机查看调用明细、分段速度、五档防降智健康诊断与用量统计。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "GPT Pulse 性能监测",
+    "shortDescription": "在 ChatGPT / Codex 窗口旁查看本机性能与健康诊断",
+    "longDescription": "点击胶囊查看当前窗口对应的实时与历史调用，支持按轮次或步骤筛选五档健康状态（全部/满血/单步异动/残血/硬降智）、主动盲测与反代协议验真、本机全量历史汇总及表格导出。",
+    "developerName": "GPT Pulse",
+    "category": "Developer Tools",
+    "brandColor": "#70A5FF",
+    "defaultPrompt": ["打开 GPT Pulse 性能监测悬浮窗"]
+  }
+}

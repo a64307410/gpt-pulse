@@ -1,0 +1,13 @@
+{
+  "name": "gpt-pulse",
+  "interface": { "displayName": "GPT Pulse" },
+  "plugins": [
+    {
+      "name": "chatgpt-pulse",
+      "source": { "source": "local", "path": "./plugins/chatgpt-pulse" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}
+

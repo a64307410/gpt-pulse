@@ -1,0 +1,15 @@
+{
+  "name": "chatgpt-pulse",
+  "version": "1.3.7",
+  "description": "打开本机 GPT Pulse 性能与防降智监测胶囊，查看 Codex 的分段速度、缓存命中率、五档健康取证和调用明细。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "GPT Pulse 性能监测",
+    "shortDescription": "显示本机 Codex 性能与防降智监测胶囊",
+    "longDescription": "在 Windows 或 macOS 上打开本机 GPT Pulse。胶囊跟随 ChatGPT/Codex 窗口，纯本地解析会话日志展示上下文占用、思考/正文分段速率、首响/首字延迟、五档健康诊断（满血/单步异动/残血/硬降智）、主动盲测验真与用量导出。",
+    "developerName": "GPT Pulse",
+    "category": "Developer Tools",
+    "brandColor": "#70A5FF",
+    "defaultPrompt": ["打开 GPT Pulse 性能监测胶囊"]
+  }
+}

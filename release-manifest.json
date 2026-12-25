@@ -1,0 +1,15 @@
+{
+    "version":  "1.3.7",
+    "published_at":  "2026-12-25T22:00:00+08:00",
+    "notes":  "纯客户端 Codex 日志健康取证引擎：统一 5 档步骤健康胶囊（全部 / 满血 / 单步异动 / 残血 / 硬降智），支持推理密文完整性、同轮上下文守恒与 6 分钟缓存 TTL 校验，新增认知与思考盲测 v2、可选反代协议验真与可配置 GitHub Releases 更新源。",
+    "files":  {
+                  "ChatGPTPulse.exe":  {
+                                           "url":  "https://github.com/a64307410/gpt-pulse/releases/latest/download/ChatGPTPulse.exe",
+                                           "sha256":  "35c244bcd1af21691022a054a4d383cfc7bde5651d82edcdd0f6df3b818b92b0"
+                                       },
+                  "PulseWatch.exe":  {
+                                         "url":  "https://github.com/a64307410/gpt-pulse/releases/latest/download/PulseWatch.exe",
+                                         "sha256":  "ecfc813f6c9e7602cdcff0da25bef7d82d0bc9a0f0c378c15d943b523251dec3"
+                                     }
+              }
+}
